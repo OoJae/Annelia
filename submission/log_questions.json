@@ -1,0 +1,344 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "date": "2026-11-08",
+ "questions": [
+  {
+   "question": "What is the gamma ray at 2850 m in well F-1?",
+   "tool_calls": [
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2850,
+      "curve": "GR"
+     },
+     "result": {
+      "well": "15_9-F-1",
+      "depth_m": 2850.0,
+      "curve": "GR",
+      "unit": "API",
+      "readings": [
+       {
+        "page_id": "VOLVE_T1_01_01",
+        "value": 4.22,
+        "confidence": 0.95,
+        "notes": ""
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "The gamma ray in well F-1 at 2850 m is 4.22 API (page VOLVE_T1_01_01, confidence 0.95).",
+   "cost": 0.000387
+  },
+  {
+   "question": "What is the average bulk density between 3300 and 3350 m in well F-1 C?",
+   "tool_calls": [
+    {
+     "name": "get_interval_stats",
+     "arguments": {
+      "well": "F-1 C",
+      "top_m": 3300,
+      "base_m": 3350,
+      "curve": "RHOB"
+     },
+     "result": {
+      "well": "15_9-F-1 C",
+      "curve": "RHOB",
+      "unit": "g/cm3",
+      "interval_m": [
+       3300.0,
+       3350.0
+      ],
+      "share_of_interval_digitised": 1.0,
+      "samples": 411,
+      "mean": 2.4665,
+      "median": 2.4743,
+      "min": 2.2423,
+      "max": 2.6864,
+      "pages": [
+       "VOLVE_T1_04_01"
+      ]
+     }
+    }
+   ],
+   "answer": "The average bulk density between 3300 and 3350 m in well F-1 C is 2.4665 g/cm\u00b3 (based on 411 samples, page VOLVE_T1_04_01, with the full interval digitised).",
+   "cost": 0.000421
+  },
+  {
+   "question": "Where in well F-15 D is the gamma ray below 40 API and the resistivity above 20 ohm.m?",
+   "tool_calls": [
+    {
+     "name": "find_intervals",
+     "arguments": {
+      "well": "F-15 D",
+      "conditions": [
+       {
+        "curve": "GR",
+        "op": "<",
+        "value": 40
+       },
+       {
+        "curve": "RT",
+        "op": ">",
+        "value": 20
+       }
+      ]
+     },
+     "result": {
+      "well": "15_9-F-15 D",
+      "conditions": [
+       {
+        "curve": "GR",
+        "op": "<",
+        "value": 40
+       },
+       {
+        "curve": "RT",
+        "op": ">",
+        "value": 20
+       }
+      ],
+      "min_thickness_m": 2.0,
+      "units": {
+       "GR": "API",
+       "RT": "ohm.m",
+       "RHOB": "g/cm3",
+       "NPHI": "v/v"
+      },
+      "intervals_found": 10,
+      "intervals": [
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3539.3,
+        "base_m": 3553.1,
+        "thickness_m": 13.9,
+        "mean_GR": 29.58,
+        "mean_RT": 538.5804,
+        "mean_RHOB": 2.2372,
+        "mean_NPHI": 0.1943
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3561.3,
+        "base_m": 3570.5,
+        "thickness_m": 9.1,
+        "mean_GR": 8.88,
+        "mean_RT": 605.3174,
+        "mean_RHOB": 2.2102,
+        "mean_NPHI": 0.1554
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3603.0,
+        "base_m": 3633.2,
+        "thickness_m": 30.2,
+        "mean_GR": 11.53,
+        "mean_RT": 154.722,
+        "mean_RHOB": 2.2094,
+        "mean_NPHI": 0.1623
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3727.8,
+        "base_m": 3730.4,
+        "thickness_m": 2.6,
+        "mean_GR": 19.82,
+        "mean_RT": 24.2929,
+        "mean_RHOB": 2.3511,
+        "mean_NPHI": 0.1609
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3731.0,
+        "base_m": 3781.4,
+        "thickness_m": 50.3,
+        "mean_GR": 15.91,
+        "mean_RT": 39.9249,
+        "mean_RHOB": 2.2892,
+        "mean_NPHI": 0.143
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3781.7,
+        "base_m": 3816.6,
+        "thickness_m": 35.0,
+        "mean_GR": 22.99,
+        "mean_RT": 202.6148,
+        "mean_RHOB": 2.2026,
+        "mean_NPHI": 0.1772
+       },
+       {
+        "page_id": "VOLVE_T1_09_01",
+        "top_m": 3824.8,
+        "base_m": 3833.1,
+        "thickness_m": 8.3,
+        "mean_GR": 29.25,
+        "mean_RT": 982.025,
+        "mean_RHOB": 2.2285,
+        "mean_NPHI": 0.1833
+       },
+       {
+        "page_id": "VOLVE_T1_09_02",
+        "top_m": 4109.5,
+        "base_m": 4118.4,
+        "thickness_m": 9.0,
+        "mean_GR": 28.51,
+        "mean_RT": 926.5168,
+        "mean_RHOB": 2.2611,
+        "mean_NPHI": 0.1823
+       },
+       {
+        "page_id": "VOLVE_T1_09_02",
+        "top_m": 4142.1,
+        "base_m": 4147.0,
+        "thickness_m": 4.9,
+        "mean_GR": 28.37,
+        "mean_RT": 20.4462,
+        "mean_RHOB": 2.2025,
+        "mean_NPHI": 0.1975
+       },
+       {
+        "page_id": "VOLVE_T1_09_02",
+        "top_m": 4269.8,
+        "base_m": 4294.0,
+        "thickness_m": 24.2,
+        "mean_GR": 19.81,
+        "mean_RT": 313.2576,
+        "mean_RHOB": 2.3345,
+        "mean_NPHI": 0.1434
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "In well F-15 D, GR is below 40 API and RT is above 20 ohm.m over these intervals (each at least 2 m thick):\n\n- 3539.3\u20133553.1 m (13.9 m), page VOLVE_T1_09_01\n- 3561.3\u20133570.5 m (9.1 m), page VOLVE_T1_09_01\n- 3603.0\u20133633.2 m (30.2 m), page VOLVE_T1_09_01\n- 3727.8\u20133730.4 m (2.6 m), page VOLVE_T1_09_01\n- 3731.0\u20133781.4 m (50.3 m), page VOLVE_T1_09_01\n- 3781.7\u20133816.6 m (35.0 m), page VOLVE_T1_09_01\n- 3824.8\u20133833.1 m (8.3 m), page VOLVE_T1_09_01\n- 4109.5\u20134118.4 m (9.0 m), page VOLVE_T1_09_02\n- 4142.1\u20134147.0 m (4.9 m), page VOLVE_T1_09_02\n- 4269.8\u20134294.0 m (24.2 m), page VOLVE_T1_09_02",
+   "cost": 0.000767
+  },
+  {
+   "question": "What is the gamma ray at 2000 m in well F-1?",
+   "tool_calls": [
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2000,
+      "curve": "GR"
+     },
+     "result": {
+      "error": "depth not covered by the digitised pages",
+      "well": "15_9-F-1",
+      "depth_m": 2000.0,
+      "covered_intervals_m": [
+       [
+        2769.7,
+        3006.0
+       ],
+       [
+        3174.8,
+        3411.0
+       ]
+      ]
+     }
+    }
+   ],
+   "answer": "The digitised logs for well F-1 (15/9-F-1) do not cover 2000 m, so I have no gamma ray value there. The covered intervals are 2769.7\u20133006.0 m and 3174.8\u20133411.0 m.",
+   "cost": 0.000434
+  },
+  {
+   "question": "What kind of rock is at 2850 m in well F-1?",
+   "tool_calls": [
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2850,
+      "curve": "GR"
+     },
+     "result": {
+      "well": "15_9-F-1",
+      "depth_m": 2850.0,
+      "curve": "GR",
+      "unit": "API",
+      "readings": [
+       {
+        "page_id": "VOLVE_T1_01_01",
+        "value": 4.22,
+        "confidence": 0.95,
+        "notes": ""
+       }
+      ]
+     }
+    },
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2850,
+      "curve": "RHOB"
+     },
+     "result": {
+      "well": "15_9-F-1",
+      "depth_m": 2850.0,
+      "curve": "RHOB",
+      "unit": "g/cm3",
+      "readings": [
+       {
+        "page_id": "VOLVE_T1_01_01",
+        "value": 2.5786,
+        "confidence": 0.95,
+        "notes": ""
+       }
+      ]
+     }
+    },
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2850,
+      "curve": "NPHI"
+     },
+     "result": {
+      "well": "15_9-F-1",
+      "depth_m": 2850.0,
+      "curve": "NPHI",
+      "unit": "v/v",
+      "readings": [
+       {
+        "page_id": "VOLVE_T1_01_01",
+        "value": 0.0818,
+        "confidence": 0.88,
+        "notes": "steep or wiggly curve"
+       }
+      ]
+     }
+    },
+    {
+     "name": "get_log_value",
+     "arguments": {
+      "well": "F-1",
+      "depth_m": 2850,
+      "curve": "RT"
+     },
+     "result": {
+      "well": "15_9-F-1",
+      "depth_m": 2850.0,
+      "curve": "RT",
+      "unit": "ohm.m",
+      "readings": [
+       {
+        "page_id": "VOLVE_T1_01_01",
+        "value": 3.6666,
+        "confidence": 0.95,
+        "notes": ""
+       }
+      ]
+     }
+    }
+   ],
+   "answer": "At 2850 m in 15/9-F-1, GR is 4.22 API (page VOLVE_T1_01_01, confidence 0.95), RHOB is 2.5786 g/cm3 (same page, confidence 0.95), NPHI is 0.0818 v/v (same page, confidence 0.88, flagged as a steep or wiggly curve), and RT is 3.6666 ohm.m (same page, confidence 0.95).\n\nInterpretation: very low GR with fairly high density and low neutron porosity suggests a dense, clean carbonate such as chalk or limestone rather than shale or porous sandstone.",
+   "cost": 0.000833
+  }
+ ]
+}

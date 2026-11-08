@@ -1,0 +1,836 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "date": "2026-11-08",
+ "usage": {
+  "VOLVE_T1_01_01": {
+   "input_tokens": 1121,
+   "output_tokens": 531,
+   "seconds": 4.67,
+   "cost": 0.0003776
+  },
+  "VOLVE_T1_01_02": {
+   "input_tokens": 1121,
+   "output_tokens": 625,
+   "seconds": 5.5,
+   "cost": 0.0004246
+  },
+  "VOLVE_T1_02_01": {
+   "input_tokens": 1121,
+   "output_tokens": 557,
+   "seconds": 8.53,
+   "cost": 0.0003906
+  },
+  "VOLVE_T1_02_02": {
+   "input_tokens": 1121,
+   "output_tokens": 528,
+   "seconds": 4.29,
+   "cost": 0.0003761
+  },
+  "VOLVE_T1_03_01": {
+   "input_tokens": 1121,
+   "output_tokens": 520,
+   "seconds": 4.29,
+   "cost": 0.0003721
+  },
+  "VOLVE_T1_03_02": {
+   "input_tokens": 1121,
+   "output_tokens": 537,
+   "seconds": 4.11,
+   "cost": 0.0003806
+  },
+  "VOLVE_T1_04_01": {
+   "input_tokens": 1121,
+   "output_tokens": 558,
+   "seconds": 4.76,
+   "cost": 0.0003911
+  },
+  "VOLVE_T1_04_02": {
+   "input_tokens": 1121,
+   "output_tokens": 585,
+   "seconds": 6.14,
+   "cost": 0.0004046
+  },
+  "VOLVE_T1_05_01": {
+   "input_tokens": 1121,
+   "output_tokens": 555,
+   "seconds": 4.29,
+   "cost": 0.0003896
+  },
+  "VOLVE_T1_05_02": {
+   "input_tokens": 1121,
+   "output_tokens": 569,
+   "seconds": 4.33,
+   "cost": 0.0003966
+  },
+  "VOLVE_T1_06_01": {
+   "input_tokens": 1121,
+   "output_tokens": 566,
+   "seconds": 4.46,
+   "cost": 0.0003951
+  },
+  "VOLVE_T1_06_02": {
+   "input_tokens": 1121,
+   "output_tokens": 588,
+   "seconds": 4.36,
+   "cost": 0.0004061
+  },
+  "VOLVE_T1_07_01": {
+   "input_tokens": 1121,
+   "output_tokens": 632,
+   "seconds": 4.29,
+   "cost": 0.0004281
+  },
+  "VOLVE_T1_07_02": {
+   "input_tokens": 1121,
+   "output_tokens": 652,
+   "seconds": 5.2,
+   "cost": 0.0004381
+  },
+  "VOLVE_T1_08_01": {
+   "input_tokens": 1121,
+   "output_tokens": 641,
+   "seconds": 5.22,
+   "cost": 0.0004326
+  },
+  "VOLVE_T1_08_02": {
+   "input_tokens": 1121,
+   "output_tokens": 765,
+   "seconds": 5.49,
+   "cost": 0.0004946
+  },
+  "VOLVE_T1_09_01": {
+   "input_tokens": 1121,
+   "output_tokens": 577,
+   "seconds": 4.34,
+   "cost": 0.0004006
+  },
+  "VOLVE_T1_09_02": {
+   "input_tokens": 1121,
+   "output_tokens": 602,
+   "seconds": 4.57,
+   "cost": 0.0004131
+  }
+ },
+ "pages": {
+  "VOLVE_T1_01_01": {
+   "well": "15/9-F-1",
+   "page_id": "VOLVE_T1_01_01",
+   "md_top_m": 2769.7,
+   "md_base_m": 3006.0,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_01_02": {
+   "well": "15/9-F-1",
+   "page_id": "VOLVE_T1_01_02",
+   "md_top_m": 3174.8,
+   "md_base_m": 3411.0,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_02_01": {
+   "well": "15/9-F-1 A",
+   "page_id": "VOLVE_T1_02_01",
+   "md_top_m": 2778.0,
+   "md_base_m": 3026.2,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_02_02": {
+   "well": "15/9-F-1 A",
+   "page_id": "VOLVE_T1_02_02",
+   "md_top_m": 3203.4,
+   "md_base_m": 3451.5,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_03_01": {
+   "well": "15/9-F-1 B",
+   "page_id": "VOLVE_T1_03_01",
+   "md_top_m": 3154.9,
+   "md_base_m": 3374.9,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_03_02": {
+   "well": "15/9-F-1 B",
+   "page_id": "VOLVE_T1_03_02",
+   "md_top_m": 3293.6,
+   "md_base_m": 3415.0,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm.m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_04_01": {
+   "well": "15/9-F-1 C",
+   "page_id": "VOLVE_T1_04_01",
+   "md_top_m": 3223.3,
+   "md_base_m": 3461.5,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_04_02": {
+   "well": "15/9-F-1 C",
+   "page_id": "VOLVE_T1_04_02",
+   "md_top_m": 3631.7,
+   "md_base_m": 3869.9,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm.m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_05_01": {
+   "well": "15/9-F-11 A",
+   "page_id": "VOLVE_T1_05_01",
+   "md_top_m": 2767.6,
+   "md_base_m": 3041.0,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_05_02": {
+   "well": "15/9-F-11 A",
+   "page_id": "VOLVE_T1_05_02",
+   "md_top_m": 3236.3,
+   "md_base_m": 3509.7,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_06_01": {
+   "well": "15/9-F-11 B",
+   "page_id": "VOLVE_T1_06_01",
+   "md_top_m": 3452.3,
+   "md_base_m": 3816.6,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_06_02": {
+   "well": "15/9-F-11 B",
+   "page_id": "VOLVE_T1_06_02",
+   "md_top_m": 4076.8,
+   "md_base_m": 4441.2,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_07_01": {
+   "well": "15/9-F-11 T2",
+   "page_id": "VOLVE_T1_07_01",
+   "md_top_m": 2898.8,
+   "md_base_m": 3360.2,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_07_02": {
+   "well": "15/9-F-11 T2",
+   "page_id": "VOLVE_T1_07_02",
+   "md_top_m": 3689.8,
+   "md_base_m": 4151.2,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_08_01": {
+   "well": "15/9-F-12",
+   "page_id": "VOLVE_T1_08_01",
+   "md_top_m": 1174.8,
+   "md_base_m": 1694.8,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_08_02": {
+   "well": "15/9-F-12",
+   "page_id": "VOLVE_T1_08_02",
+   "md_top_m": 2300.6,
+   "md_base_m": 2820.6,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_09_01": {
+   "well": "15/9-F-15 D",
+   "page_id": "VOLVE_T1_09_01",
+   "md_top_m": 3524.8,
+   "md_base_m": 3844.5,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  },
+  "VOLVE_T1_09_02": {
+   "well": "15/9-F-15 D",
+   "page_id": "VOLVE_T1_09_02",
+   "md_top_m": 4072.8,
+   "md_base_m": 4392.4,
+   "tracks": [
+    {
+     "curve": "GR",
+     "description": "Gamma ray",
+     "left_value": 0,
+     "right_value": 180,
+     "unit": "API",
+     "scale": "linear"
+    },
+    {
+     "curve": "RT",
+     "description": "Deep resistivity",
+     "left_value": 0.2,
+     "right_value": 2000,
+     "unit": "ohm m",
+     "scale": "log"
+    },
+    {
+     "curve": "RHOB",
+     "description": "Bulk density",
+     "left_value": 1.8,
+     "right_value": 3,
+     "unit": "g/cm3",
+     "scale": "linear"
+    },
+    {
+     "curve": "NPHI",
+     "description": "Neutron porosity",
+     "left_value": -0.05,
+     "right_value": 0.55,
+     "unit": "v/v",
+     "scale": "linear"
+    }
+   ]
+  }
+ }
+}
